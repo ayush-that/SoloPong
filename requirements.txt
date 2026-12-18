@@ -161,6 +161,6 @@ watchdog==4.0.1
 watchfiles==0.22.0
 weasel==0.4.1
 websockets==12.0
-Werkzeug==3.0.3
+Werkzeug==3.1.9
 withlog==0.0.3
 wrapt==1.16.0
