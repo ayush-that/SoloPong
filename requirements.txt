@@ -19,7 +19,7 @@ colorama==0.4.6
 colored==2.2.4
 confection==0.1.5
 contourpy==1.2.1
-cryptography==42.0.7
+cryptography==50.0.0
 cvzone==1.6.1
 cycler==0.12.1
 cymem==2.0.8
