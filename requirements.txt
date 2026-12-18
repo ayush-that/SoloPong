@@ -136,7 +136,7 @@ sounddevice==0.4.7
 spacy==3.7.5
 spacy-legacy==3.0.12
 spacy-loggers==1.0.5
-sqlparse==0.5.0
+sqlparse==0.6.0
 srsly==2.4.8
 starlette==0.37.2
 streamlit==1.36.0
