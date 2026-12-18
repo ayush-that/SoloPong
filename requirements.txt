@@ -24,7 +24,7 @@ cvzone==1.6.1
 cycler==0.12.1
 cymem==2.0.8
 Deprecated==1.2.14
-Django==5.0.7
+Django==5.2.20
 dnspython==2.9.0
 email_validator==2.2.0
 emoji==2.12.1
