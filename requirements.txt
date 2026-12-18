@@ -55,7 +55,7 @@ jaraco.context==5.3.0
 jaraco.functools==4.0.1
 jax==0.4.30
 jaxlib==0.4.30
-Jinja2==3.1.4
+Jinja2==3.1.6
 joblib==1.4.2
 jsonschema==4.23.0
 jsonschema-specifications==2023.12.1
