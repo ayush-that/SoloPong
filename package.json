@@ -10,6 +10,6 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "tailwindcss": "^3.4.4"
+    "tailwindcss": "^4.3.5"
   }
 }
