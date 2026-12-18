@@ -34,7 +34,7 @@ fastapi-cli==0.0.4
 filelock==3.15.4
 Flask==3.0.3
 flatbuffers==24.3.25
-fonttools==4.53.1
+fonttools==4.60.2
 fpdf==1.7.2
 fsspec==2024.6.1
 gitdb==4.0.11
